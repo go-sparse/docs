@@ -37,7 +37,7 @@ The pages describe **sparse v0.2.0**, published under `0.2/`.
 | `layouts/_partials/custom/` | the version selector and the outdated-version banner (read `versions.json`) |
 | `layouts/_partials/favicons.html` | the brand's favicons |
 | `assets/css/custom.css` | the brand red as Hextra's primary colour |
-| `themes/hextra` | submodule: [tannevaled/hextra](https://github.com/tannevaled/hextra), pinned to v0.16.0 |
+| `themes/hextra` | submodule: [tannevaled/hextra](https://github.com/tannevaled/hextra), pinned to v0.26.0 |
 | `branding` | submodule: [go-sparse/brand](https://github.com/go-sparse/brand) |
 | `scripts/publish-version.sh` | puts one build into a `gh-pages` checkout and rewrites `versions.json`, `latest` and the root redirect |
 
